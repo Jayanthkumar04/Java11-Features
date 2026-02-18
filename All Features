@@ -1,0 +1,15 @@
+1)Http Client (standard)
+
+2)Local-Variable syntax for Lambda parameters
+
+3)Launch Single file source code programs
+
+4)String utility methods
+   i)Repeat
+   ii)Lines
+   iii)Strip,StripLeading,StringTrailing
+
+5)File Utility Methods
+   i)readString
+   II)writeString
+
